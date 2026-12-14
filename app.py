@@ -23,7 +23,7 @@ if not api_key:
 # 1. PAGE CONFIGURATION
 # --------------------------------------------------
 
-st.set_page_config(
+st.set_page_config (
     page_title="AI MCQ Quiz Generator",
     page_icon="🧠",
     layout="wide"
