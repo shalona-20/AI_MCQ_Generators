@@ -8,7 +8,7 @@ from groq import Groq
 
 load_dotenv()
 
-api_key = st.secrets.get("GROQ_API_KEY",OS.getenv("GROQ_API_KEY"))
+api_key = OS.getenv("GROQ_API_KEY"))
 
 if not api_key:
     st.error("Groq API key not found. Check your .env file.")
