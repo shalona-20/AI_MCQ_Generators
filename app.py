@@ -18,7 +18,6 @@ if not api_key:
         st.error("Groq API key not found. Check your .env file.")
         st.stop()
 
-client = Groq(api_key=api_key)
 
 # --------------------------------------------------
 # 1. PAGE CONFIGURATION
