@@ -11,8 +11,12 @@ load_dotenv()
 api_key = OS.getenv("GROQ_API_KEY"))
 
 if not api_key:
-    st.error("Groq API key not found. Check your .env file.")
-    st.stop()
+    try:
+        api_key=st.secrets["GROQ_API_KEY"]
+        expect(keyerror,fileNotfounderror"):
+    
+        st.error("Groq API key not found. Check your .env file.")
+        st.stop()
 
 client = Groq(api_key=api_key)
 
