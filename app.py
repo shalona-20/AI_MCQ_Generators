@@ -13,17 +13,18 @@ api_key = os.getenv("GROQ_API_KEY")
 if not api_key:
     try:
         api_key=st.secrets["GROQ_API_KEY"]
-        expect(keyerror,fileNotfounderror)
-    
-        st.error("Groq API key not found. Check your .env file.")
+        expect Exception:api_key=None
+if not api_key:            
+        st.error("Groq API key not found. Check your streamlit secrets.")
         st.stop()
+client = Groq(api_key=api_key)   
 
 
 # --------------------------------------------------
 # 1. PAGE CONFIGURATION
 # --------------------------------------------------
 
-st.set_page_config (
+st.set_page_config(
     page_title="AI MCQ Quiz Generator",
     page_icon="🧠",
     layout="wide"
