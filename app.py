@@ -13,7 +13,7 @@ api_key = os.getenv("GROQ_API_KEY")
 if not api_key:
     try:
         api_key=st.secrets["GROQ_API_KEY"]
-        expect Exception:api_key=None
+        expect Exception:key=None
 if not api_key:            
         st.error("Groq API key not found. Check your streamlit secrets.")
         st.stop()
