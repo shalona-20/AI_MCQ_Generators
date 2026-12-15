@@ -15,7 +15,7 @@ if not api_key:
         key=st.secrets["GROQ_API_KEY"]
     except Exception:
            key=None
- return key       
+return key       
 if not api_key:            
         st.error("Groq API key not found. Check your streamlit secrets.")
         st.stop()
