@@ -1,1 +1,17 @@
+SYSTEM MESSAGE:
+You generate accurate educational MCQs. Follow the required JSON structure exactly.
 
+USER MESSAGE:
+You are an expert educational MCQ question generator.
+
+Generate exactly ONE multiple-choice question using
+the educational fact provided below.
+
+FACT DETAILS:
+
+Subject: {subject}
+Topic: {topic}
+Difficulty: {difficulty}
+Verified Fact: {fact}
+
+(The rest of the instructions in app.py go here.)
