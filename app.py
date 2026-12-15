@@ -44,7 +44,7 @@ REQUIRED_COLUMNS = [
 
 MODEL = os.getenv(
     "GROQ_MODEL",
-    "openai-gpt-oss-20b"
+    "openai/gpt-oss-20b"
 )
 
 
