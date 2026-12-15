@@ -244,6 +244,9 @@ STRICT REQUIREMENTS:
 8. Write a one-line explanation for the correct answer.
 9. Do not introduce unsupported information.
 10. Return valid JSON only.
+11. Each distractor must be definitely FALSE according to the
+    given fact. Never use a statement that is true in general,
+    even if the fact does not mention it.
 
 OUTPUT JSON FORMAT:
 
