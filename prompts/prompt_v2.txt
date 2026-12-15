@@ -1,1 +1,48 @@
+SYSTEM MESSAGE:
+You generate accurate educational MCQs. Follow the required JSON structure exactly.
 
+USER MESSAGE:
+You are an expert educational MCQ question generator.
+
+Generate exactly ONE multiple-choice question using
+the educational fact provided below.
+
+FACT DETAILS:
+
+Subject: {subject}
+Topic: {topic}
+Difficulty: {difficulty}
+Verified Fact: {fact}
+
+STRICT REQUIREMENTS:
+
+1. Generate exactly one clear question.
+2. Generate exactly four unique answer options.
+3. There must be exactly one correct answer.
+4. The correct answer MUST be supported by the given fact.
+5. Create three plausible distractors.
+6. Distractors must be clearly incorrect when checked
+   against the given fact.
+7. Do not create silly or unrelated options.
+8. Write a one-line explanation for the correct answer.
+9. Do not introduce unsupported information.
+10. Return valid JSON only.
+11. Each distractor must be definitely FALSE according to the
+    given fact. Never use a statement that is true in general,
+    even if the fact does not mention it.
+
+OUTPUT JSON FORMAT:
+
+{
+    "question": "Question text",
+    "options": [
+        "Option 1",
+        "Option 2",
+        "Option 3",
+        "Option 4"
+    ],
+    "correct_answer": "Exact correct option text",
+    "explanation": "One-line explanation."
+}
+
+Do not include Markdown or any text outside JSON.
